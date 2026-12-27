@@ -8,7 +8,7 @@ architecture, smooth UI and reliable data handling.
 
 ---
 
-- Currently building **Ledger Pro** — a cross-platform ledger &amp; account-management app.
+- Currently building **Ledger Pro** — a cross-platform ledger & account-management app.
 - Working with **Flutter, Dart, Firebase, SQLite** and **REST APIs**.
 - Reach me at **ahmerabid776@gmail.com**
 
@@ -29,9 +29,14 @@ architecture, smooth UI and reliable data handling.
 | Project | Description |
 | --- | --- |
 | **[Ledger Pro](https://github.com/ahmer-ali-bit/Balance-Desk)** | Cross-platform ledger and account-management app with customer balances, daily snapshots, inventory entries and PDF/CSV export. |
+| **[Blood Connect](https://github.com/ahmer-ali-bit/Blood-Connect)** | Blood donation app connecting donors with people in need, built with Flutter and Firebase. |
 | **[UniEvent-360](https://github.com/ahmer-ali-bit/UniEvent-360)** | University event management and QR ticketing app for The Islamia University of Bahawalpur, built with Flutter and Firebase. |
-| **[HisabFlow](https://github.com/ahmer-ali-bit/hisabflow)** | Ledger and accounts management app for tracking customer balances and transactions. |
+| **[EverSalon](https://github.com/ahmer-ali-bit/EverSalon)** | Salon management and booking app with separate admin and customer panels. |
+| **[EverMont LMS](https://github.com/ahmer-ali-bit/EverMont-LMS)** | Learning management system with courses, assignments, quizzes, attendance and certificates. |
+| **[Kisan Hisab](https://github.com/ahmer-ali-bit/Kisan-Hisab)** | Farmer's ledger app to track daily entries, rates and pending balances. |
+| **[Sky Ludo](https://github.com/ahmer-ali-bit/Sky-Ludo)** | Multiplayer Ludo game with online rooms, tournaments, in-game chat and an in-app store. |
 | **[PaintVision-AI](https://github.com/ahmer-ali-bit/PaintVision-AI)** | AI-assisted paint and colour visualisation app with in-app browsing and checkout. |
+| **[HisabFlow](https://github.com/ahmer-ali-bit/hisabflow)** | Ledger and accounts management app for tracking customer balances and transactions. _(work in progress)_ |
 
 ---
 
