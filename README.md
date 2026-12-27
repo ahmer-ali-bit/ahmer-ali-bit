@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Ahmer Ali</h1>
+<h3 align="center">Mobile App Developer · Flutter</h3>
 
-<!--
-**ahmer-ali-bit/ahmer-ali-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+I build cross-platform mobile applications with <b>Flutter</b> — focused on clean
+architecture, smooth UI and reliable data handling.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently building **Ledger Pro** — a cross-platform ledger &amp; account-management app.
+- Working with **Flutter, Dart, Firebase, SQLite** and **REST APIs**.
+- Reach me at **ahmerabid776@gmail.com**
+
+---
+
+### Tech Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### Featured Projects
+
+| Project | Description |
+| --- | --- |
+| **[Ledger Pro](https://github.com/ahmer-ali-bit/Balance-Desk)** | Cross-platform ledger and account-management app with customer balances, daily snapshots, inventory entries and PDF/CSV export. |
+| **[UniEvent-360](https://github.com/ahmer-ali-bit/UniEvent-360)** | University event management and QR ticketing app for The Islamia University of Bahawalpur, built with Flutter and Firebase. |
+| **[HisabFlow](https://github.com/ahmer-ali-bit/hisabflow)** | Ledger and accounts management app for tracking customer balances and transactions. |
+| **[PaintVision-AI](https://github.com/ahmer-ali-bit/PaintVision-AI)** | AI-assisted paint and colour visualisation app with in-app browsing and checkout. |
+
+---
+
+### GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmer-ali-bit&show_icons=true&hide_border=true&title_color=0f7b6c&icon_color=0f7b6c)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmer-ali-bit&layout=compact&hide_border=true&title_color=0f7b6c)
