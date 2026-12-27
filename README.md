@@ -38,9 +38,3 @@ architecture, smooth UI and reliable data handling.
 | **[PaintVision-AI](https://github.com/ahmer-ali-bit/PaintVision-AI)** | AI-assisted paint and colour visualisation app with in-app browsing and checkout. |
 | **[HisabFlow](https://github.com/ahmer-ali-bit/hisabflow)** | Ledger and accounts management app for tracking customer balances and transactions. _(work in progress)_ |
 
----
-
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmer-ali-bit&show_icons=true&hide_border=true&title_color=0f7b6c&icon_color=0f7b6c)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmer-ali-bit&layout=compact&hide_border=true&title_color=0f7b6c)
